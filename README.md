@@ -6,11 +6,11 @@
 
 ---
 
-### study Overview
+### Overview
 
-This study applies and compares three primary ensemble techniques (**Bagging, Boosting, and Stacking**) to solve a complex, time-series-based **regression** problem. The task is to act as a data scientist for a city's bike-sharing program and build a model to accurately forecast the total hourly count of rented bikes (`cnt`).
+This assignment applies and compares three primary ensemble techniques (**Bagging, Boosting, and Stacking**) to solve a complex, time-series-based **regression** problem. The task is to act as a data scientist for a city's bike-sharing program and build a model to accurately forecast the total hourly count of rented bikes (`cnt`).
 
-A critical aspect of this study is the use of a **chronological train-test split**, which correctly simulates forecasting the future and avoids data leakage. The primary goal is to minimize the prediction error (Root Mean Squared Error (RMSE)) by diagnosing the bias vs variance trade-off and applying the correct ensemble strategy, including hyperparameter tuning.
+A critical aspect of this implementation is the use of a **chronological train-test split**, which correctly simulates forecasting the future and avoids data leakage. The primary goal is to minimize the prediction error (Root Mean Squared Error (RMSE)) by diagnosing the bias vs variance trade-off and applying the correct ensemble strategy, including hyperparameter tuning.
 
 The study compares the following models:
 * Decision Tree Regressor (Baseline)
@@ -70,5 +70,6 @@ For a complete evaluation of this submission, the following files must be presen
 ### Final Recommendation
 
 * **Recommended Model:** **Tuned Gradient Boost Model**. It is the clear winner, providing the best predictive accuracy by a wide margin. It successfully solved the high-bias nature of the problem and, after tuning, produced an exceptionally accurate model. 
+
 
 * **Actionable Insight:** This study proves that a multi-step process is critical. We first diagnosed the problem (bias & variance), applied the correct tool (Boosting), and then **optimized that tool (Tuning)** to achieve the final, winning result.
